@@ -1,0 +1,3 @@
+# Daftar nama paket Android yang dianggap berbahaya (satu per baris, huruf kecil).
+# Baris diawali # diabaikan. Contoh:
+# com.contoh.spyware

@@ -1,0 +1,4 @@
+# Daftar hash SHA256 malware yang ingin dicocokkan (1 hash per baris, huruf kecil/besar bebas).
+# Isi sendiri dari sumber tepercaya (mis. MalwareBazaar, laporan insiden). Baris berawalan # diabaikan.
+# Contoh format (BUKAN hash nyata):
+# 0000000000000000000000000000000000000000000000000000000000000000

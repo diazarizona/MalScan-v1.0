@@ -1,0 +1,10 @@
+MalScan - Hak Cipta (c) 2026 Nanda Diaz Arizona (@nanda_diaz_arizona, arizona.my.id)
+
+Diizinkan: memakai, mempelajari, dan membagikan MalScan secara utuh dan tanpa biaya,
+termasuk untuk pelatihan dan seminar, dengan tetap mencantumkan nama pembuat.
+
+Tidak diizinkan tanpa izin tertulis pembuat: menjual MalScan, menghapus nama/hak cipta pembuat,
+atau menyebarkan versi yang diubah dengan nama MalScan atau nama pembuat.
+
+Perangkat lunak disediakan "sebagaimana adanya", tanpa jaminan apa pun. MalScan adalah pemeriksa heuristik,
+bukan pengganti antivirus, dan hasil AMAN bukan jaminan bebas malware.

@@ -1,0 +1,28 @@
+# hasil build / paket rilis (dibagikan lewat GitHub Releases, bukan di repo)
+dist/
+*.zip
+*.exe
+
+# kunci privat tanda tangan update: JANGAN PERNAH di-commit
+*.pfx
+*.key
+update-privkey.xml
+*privat*
+
+# data pencatat unduhan dan password server
+web-unduhan/_data/*.php
+web-unduhan/config.local.php
+web-unduhan/_data/*.log
+
+# berkas kerja
+HANDOFF-*.md
+*.bak
+Thumbs.db
+
+# hasil scan peserta/perkara (bisa berisi data pribadi): JANGAN di-commit
+Laporan/
+laporan/
+*.html.bak
+
+# ADB bawaan (biner Google, besar): unduh terpisah atau lewat Releases
+tools/

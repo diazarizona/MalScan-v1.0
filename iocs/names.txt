@@ -1,0 +1,3 @@
+# Nama file/proses tambahan yang dianggap mencurigakan (1 per baris, huruf kecil). Baris berawalan # diabaikan.
+# Contoh:
+# svch0st.exe
